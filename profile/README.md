@@ -6,7 +6,7 @@ Plan routes, record your hikes with the phone's own sensors, and keep your maps 
 
 | Repository | What's inside |
 |---|---|
-| [aret-ios](https://github.com/aret-app/aret-ios) | iOS app (SwiftUI, MapLibre, offline-first) |
+| [aret-ios](https://github.com/aret-app/aret-app) | Mobile app (Android, iOS, Web) |
 | [aret-backend](https://github.com/aret-app/aret-backend) | Rust services: identity, tracks & sync, route planning |
 | [aret-maps](https://github.com/aret-app/aret-maps) | Tile pipeline, map styles, terrain and routing data |
 | [aret-infra](https://github.com/aret-app/aret-infra) | Deployment and operations |
